@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathew Marunninal - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Mathew Marunninal</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Mathew Marunninal</h1>
+            <p class="tagline">Computer Science Engineer & Full-Stack Developer</p>
+            <p class="description">Passionate about building scalable systems and creating seamless user experiences across platforms.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/mathewmarunninal" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Mach50" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:mathewmanoj.mec@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a Computer Science Engineering student at Govt. Model Engineering College with a passion for system software, desktop app development, and DevOps. I thrive on solving complex problems and creating elegant solutions that bridge the gap between user experience and technical implementation.</p>
+                    <p>My journey in technology started with a love for programming, and I've since expanded my expertise across multiple domains including mobile development, Rust systems programming, and cloud infrastructure. I believe in writing clean, maintainable code that stands the test of time.</p>
+                    <p>When I'm not coding, you'll find me cycling or working on side projects that challenge my skills and push my boundaries.</p>
+                </div>
+                <div class="profile-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul class="skill-list">
+                        <li>Python, Rust, C, Kotlin, Nix, MariaDB, Tauri, Svelte, JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul class="skill-list">
+                        <li>Communication</li>
+                        <li>Problem Solving</li>
+                        <li>Adaptability</li>
+                        <li>Attention to Detail</li>
+                        <li>Team Collaboration</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Interests</h3>
+                    <ul class="skill-list">
+                        <li>System Software</li>
+                        <li>Desktop App Development</li>
+                        <li>DevOps</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Software Development Intern</h3>
+                        <h4>Lascade (4 months)</h4>
+                        <p class="timeline-date">2024</p>
+                        <ul>
+                            <li>Assisted in developing a Google Maps data decoding implementation for an Android app with 1M+ downloads, drastically reducing user onboarding time</li>
+                            <li>Contributed to alpha testing of various applications and created detailed bug report writeups</li>
+                            <li>Technologies Used: Kotlin, Android Studio, Vite, React</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>JetStream</h3>
+                        <p class="project-role">Team Lead (Ongoing)</p>
+                    </div>
+                    <p class="project-description">A PC-Android integration system and extensible protocol to provide seamless user experience across platforms. Facilitates syncing of notifications and clipboard across workstations and mobile devices.</p>
+                    <div class="project-tech">
+                        <span>Rust</span>
+                        <span>Tauri</span>
+                        <span>Svelte</span>
+                        <span>Kotlin</span>
+                        <span>Websockets</span>
+                    </div>
+                    <div class="project-team">Team Size: 5</div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Kokoro-Local</h3>
+                        <p class="project-role">Programmer (1 month)</p>
+                    </div>
+                    <p class="project-description">A locally hostable OpenAI API compatible Kokoro TTS implementation in Rust using ONNX Runtime which can be used with screen reader extensions on browsers.</p>
+                    <div class="project-tech">
+                        <span>Rust</span>
+                        <span>ONNX Runtime</span>
+                        <span>RESTful APIs</span>
+                    </div>
+                    <div class="project-team">Team Size: 1</div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Lucy Homelab</h3>
+                        <p class="project-role">Administrator (Ongoing)</p>
+                    </div>
+                    <p class="project-description">Hosting a private homelab server running NixOS with in-depth status monitoring and alerting using Grafana and Prometheus. Provides quality-of-life services for file synchronization, automatic backups, media hosting and smart home management.</p>
+                    <div class="project-tech">
+                        <span>Nix/NixOS</span>
+                        <span>Cloudflare Tunnels</span>
+                        <span>Grafana</span>
+                        <span>Prometheus</span>
+                    </div>
+                    <div class="project-team">Team Size: 1</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <h3>B.Tech in Computer Science Engineering</h3>
+                    <p>Govt. Model Engineering College</p>
+                    <p>Grade: 7.96/10</p>
+                    <p>2027</p>
+                    <p>KTU</p>
+                </div>
+                <div class="education-card">
+                    <h3>12th Grade</h3>
+                    <p>St. Peter's Senior Secondary School</p>
+                    <p>Grade: 95.2%</p>
+                    <p>2023</p>
+                    <p>CBSE</p>
+                </div>
+                <div class="education-card">
+                    <h3>10th Grade</h3>
+                    <p>St. Peter's Senior Secondary School</p>
+                    <p>Grade: 92%</p>
+                    <p>2021</p>
+                    <p>CBSE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-envelope"></i> mathewmanoj.mec@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +91 7736096741</p>
+                    <div class="social-links-large">
+                        <a href="https://linkedin.com/in/mathewmarunninal" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Mach50" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" action="mailto:mathewmanoj.mec@gmail.com" method="post" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mathew Marunninal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
